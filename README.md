@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Milan.
 
-<!--
-**aerlaw/aerlaw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer focused on Applied AI, Computer Vision and efficient software systems.
 
-Here are some ideas to get you started:
+I have hands-on experience building machine learning pipelines, optimizing model inference and deploying containerized applications. My background also includes backend development, cybersecurity and self-hosted infrastructure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical interests
+
+- Applied AI and Computer Vision
+- Python, C# and backend engineering
+- Efficient ML inference and performance optimization
+- Software architecture and automation
+- Docker, Linux and self-hosted infrastructure
+
+## Portfolio
+
+[aerlaw.tech](https://aerlaw.tech)
+
+## Languages
+
+French, English and Serbian.
